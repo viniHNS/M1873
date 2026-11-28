@@ -1,0 +1,298 @@
+{
+  "35375b2e80a84e2571e6f13a": {
+    "itemTplToClone": "61f7c9e189e6fb1a5e3ea78d",
+    "parentId": "5447b6094bdc2dc3278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "handbookPriceRoubles": 43000,
+    "fleaPriceRoubles": 62000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "weapon_springfield_m1873_1163x53r_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber1163x53R",
+      "defAmmo": "a2706c278469074839aad6b0",
+      "Chambers": [
+        {
+          "_id": "724b2740107979ef5324a810",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon_000",
+          "_parent": "35375b2e80a84e2571e6f13a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a2706c278469074839aad6b0",
+                  "9d192e1e08e9cdec89c586b4",
+                  "b95bf5b62d684bc1a5666f54",
+                  "1a1ce7b91d8f4d47e299b78a",
+                  "8d02a933231150ef18c66c1b",
+                  "4c22baa7918ff03793b0a92f"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "c7329bcdf174a690b16d6861",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "35375b2e80a84e2571e6f13a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "4091463f1f7a2d28d2e82f3d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "weapFireType": [
+        "single"
+      ],
+      "weapClass": "marksmanRifle",
+      "ReloadMode": "OnlyBarrel",
+      "isChamberLoad": true,
+      "BoltAction": false,
+      "isBoltCatch": false,
+      "Width": 4,
+      "Height": 1,
+      "Weight": 2.6,
+      "Ergonomics": 30,
+      "RecoilForceUp": 330,
+      "RecoilForceBack": 900,
+      "RecoilCamera": 0.07,
+      "IronSightRange": 100,
+      "bFirerate": 10,
+      "SingleFireRate": 450,
+      "CanQueueSecondShot": true,
+      "CenterOfImpact": 0.01
+    },
+    "locales": {
+      "en": {
+        "name": "Springfield Model 1873 \"Trapdoor\" .45-70 rifle",
+        "shortName": "M1873",
+        "description": "The Springfield Model 1873, the single-shot breech-loading rifle the US Army adopted in 1873. The hinged breechblock flips up like a trapdoor to load and eject the case, and an exposed hammer fires the .45-70 Government cartridge. One round at a time, slow to reload, but it hits hard and the long barrel is accurate."
+      },
+      "po": {
+        "name": "Fuzil Springfield Model 1873 \"Trapdoor\" .45-70",
+        "shortName": "M1873",
+        "description": "O Springfield Model 1873, o fuzil de retrocarga e tiro único que o Exército dos EUA adotou em 1873. O bloco da culatra articulado abre para cima como uma \"trapdoor\" para carregar e ejetar o estojo, e o cão externo dispara o cartucho .45-70 Government. Um tiro por vez, recarga lenta, mas bate forte e o cano longo é preciso."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoTraders": false
+  },
+  "4091463f1f7a2d28d2e82f3d": {
+    "itemTplToClone": "61f4012adfc9f01a816adda1",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 11200,
+    "fleaPriceRoubles": 16200,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_springfield_m1873_830mm_1163x53r.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "1662fbfa6ab6ec9bd2e333be",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "4091463f1f7a2d28d2e82f3d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "877b3da7f1a63ecaf584fafb",
+                  "d42a6c11b8f16771314ff415"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "ExtraSizeLeft": 2,
+      "Weight": 1.3,
+      "Velocity": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Springfield M1873 32.6\" .45-70 barrel",
+        "shortName": "M1873 32.6\"",
+        "description": "The 32.6 inch (830mm) barrel of the Springfield Model 1873 in .45-70 Government, with the handguard, barrel bands, cleaning rod and front sight. The rifle only works with this barrel."
+      },
+      "po": {
+        "name": "Cano Springfield M1873 de 32,6\" .45-70",
+        "shortName": "M1873 32,6\"",
+        "description": "O cano de 32,6 polegadas (830mm) do Springfield Model 1873 em .45-70 Government, com o guarda-mão, as braçadeiras, a vareta e a massa. O fuzil só funciona com este cano."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "4228fc694555eabc1b4fc53d": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 14000,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "877b3da7f1a63ecaf584fafb": {
+    "itemTplToClone": "5ae099925acfc4001a5fc7b3",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "handbookPriceRoubles": 900,
+    "fleaPriceRoubles": 1300,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "sight_rear_springfield_m1873_std.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.08,
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Springfield M1873 rear sight",
+        "shortName": "M1873 RS",
+        "description": "The standard rear sight of the Springfield Model 1873, held to the barrel by two screws on its base. Taking it off frees the base for a scout rail."
+      },
+      "po": {
+        "name": "Alça de mira Springfield M1873",
+        "shortName": "M1873 alça",
+        "description": "A alça de mira original do Springfield Model 1873, presa ao cano por dois parafusos na base. Tirando a alça, a base fica livre para um trilho scout."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "f7dd41e6d43f1d783f503a56": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1200,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "d42a6c11b8f16771314ff415": {
+    "itemTplToClone": "5649d9a14bdc2d79388b4580",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "handbookPriceRoubles": 3200,
+    "fleaPriceRoubles": 4600,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "sight_rear_springfield_m1873_scout_rail.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "45f5799c2cbdde5a8a1d462b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "d42a6c11b8f16771314ff415",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "558022b54bdc2dac148b458d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5d2da1e948f035477b1ce2ba",
+                  "584984812459776a704a82a6",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "615d8d878004cc50514c3233",
+                  "577d128124597739d65d0e56",
+                  "58d2664f86f7747fec5834f6",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "64785e7c19d732620e045e15",
+                  "570fd6c2d2720bc6458b457f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 0.16,
+      "Ergonomics": -1,
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Springfield M1873 scout rail mount",
+        "shortName": "M1873 Scout",
+        "description": "A no-drill scout mount for the Springfield Model 1873. It replaces the rear sight using the same two base screws, rests on the barrel and carries a short Picatinny rail ahead of the breechblock, so the block opens without hitting the sight. A ghost ring on its front end keeps the rifle usable with nothing on the rail. Takes compact reflex and holographic sights only; a magnified scope would sit too far from the eye."
+      },
+      "po": {
+        "name": "Base scout com trilho para Springfield M1873",
+        "shortName": "M1873 Scout",
+        "description": "Uma base scout sem furação para o Springfield Model 1873. Ela entra no lugar da alça usando os mesmos dois parafusos da base, apoia no cano e leva um trilho Picatinny curto à frente do bloco da culatra, então o bloco abre sem bater na mira. Um anel de mira na ponta da frente deixa o fuzil utilizável sem nada no trilho. Só aceita miras reflex e holográficas compactas; uma luneta com aumento ficaria longe demais do olho."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "cc0d242c769c5ab4d3c8ca12": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 4400,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "1ae7164d2dc65ef23986cff0": {
+    "_id": "1ae7164d2dc65ef23986cff0",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Springfield M1873",
+    "_encyclopedia": "35375b2e80a84e2571e6f13a",
+    "_parent": "27a14a81994d8a40833f2bf6",
+    "_items": [
+      {
+        "_id": "27a14a81994d8a40833f2bf6",
+        "_tpl": "35375b2e80a84e2571e6f13a",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "ec87e83d0db7293d698ba3c3",
+        "_tpl": "4091463f1f7a2d28d2e82f3d",
+        "parentId": "27a14a81994d8a40833f2bf6",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "5151ced28e602056cd1b68cf",
+        "_tpl": "877b3da7f1a63ecaf584fafb",
+        "parentId": "ec87e83d0db7293d698ba3c3",
+        "slotId": "mod_sight_rear"
+      }
+    ]
+  }
+}
