@@ -94,4 +94,4 @@ The build writes `M1873.zip` next to the project. It also copies the mod to the 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MIT](LICENSE). The license covers the code and the data of the mod; third-party models keep the terms of their authors.
